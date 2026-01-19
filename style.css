@@ -1,0 +1,175 @@
+/* CSS Reset & Basic Styling */
+:root {
+    --primary-color: #00aaff;
+    --dark-bg: #121212;
+    --card-bg: #1e1e1e;
+    --text-color: #f0f0f0;
+    --text-muted: #888;
+    --border-color: #333;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: var(--dark-bg);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+/* Container Utama */
+.container {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 15px;
+}
+
+/* Header */
+header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    color: var(--primary-color);
+    margin-bottom: 5px;
+}
+
+/* Card Section */
+.card {
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    margin-bottom: 20px;
+    border: 1px solid var(--border-color);
+    overflow: hidden; /* Agar border-radius rapi */
+}
+
+.card-header {
+    padding: 15px 20px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.card-header h2 {
+    font-size: 1.2rem;
+}
+
+.card-header .step-number {
+    display: inline-block;
+    width: 25px;
+    height: 25px;
+    background-color: var(--primary-color);
+    color: var(--dark-bg);
+    border-radius: 50%;
+    text-align: center;
+    font-weight: bold;
+    line-height: 25px;
+    margin-right: 10px;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+/* Formulir Input */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+    color: var(--text-muted);
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"] {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--dark-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    color: var(--text-color);
+    font-size: 1rem;
+}
+
+.form-group input[type="text"]:focus,
+.form-group input[type="email"]:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(0, 170, 255, 0.2);
+}
+
+/* Grid Pilihan (Nominal & Pembayaran) */
+.selection-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 10px;
+}
+
+.selection-item {
+    padding: 15px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-align: center;
+}
+
+.selection-item:hover {
+    border-color: var(--primary-color);
+    background-color: rgba(0, 170, 255, 0.1);
+}
+
+/* Kelas 'selected' akan ditambahkan oleh JavaScript */
+.selection-item.selected {
+    border-color: var(--primary-color);
+    background-color: var(--primary-color);
+    color: var(--dark-bg);
+    font-weight: bold;
+    box-shadow: 0 0 10px rgba(0, 170, 255, 0.3);
+}
+
+.selection-item .item-name {
+    font-weight: bold;
+    display: block;
+}
+
+.selection-item .item-price {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+.selection-item.selected .item-price {
+    color: var(--dark-bg);
+}
+
+/* Payment Logo */
+.payment-logo {
+    width: 80%;
+    max-width: 80px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Tombol Beli */
+.btn-submit {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--primary-color);
+    color: #fff;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.btn-submit:hover {
+    background-color: #0088cc;
+}

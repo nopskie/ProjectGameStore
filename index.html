@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman Order - Top Up Robux</title>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Top Up Robux (Roblox)</h1>
+            <p style="color: var(--text-muted);">Proses cepat, aman, dan terpercaya.</p>
+        </header>
+
+        <main>
+            <div class="card">
+                <div class="card-header">
+                    <h2><span class="step-number">1</span>Masukkan Username</h2>
+                </div>
+                <div class="card-body">
+                    <div class="form-group">
+                        <label for="username">Roblox Username</label>
+                        <input type="text" id="username" placeholder="Masukkan Username Roblox Anda">
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <h2><span class="step-number">2</span>Pilih Nominal Robux</h2>
+                </div>
+                <div class="card-body">
+                    <div class="selection-grid" id="nominal-grid">
+                        <div class="selection-item" data-nominal="80 Robux">
+                            <span class="item-name">80 Robux</span>
+                            <span class="item-price">Rp 16.000</span>
+                        </div>
+                        <div class="selection-item" data-nominal="400 Robux">
+                            <span class="item-name">400 Robux</span>
+                            <span class="item-price">Rp 79.000</span>
+                        </div>
+                        <div class="selection-item" data-nominal="800 Robux">
+                            <span class="item-name">800 Robux</span>
+                            <span class="item-price">Rp 159.000</span>
+                        </div>
+                        <div class="selection-item" data-nominal="1700 Robux">
+                            <span class="item-name">1700 Robux</span>
+                            <span class="item-price">Rp 319.000</span>
+                        </div>
+                        <div class="selection-item" data-nominal="4500 Robux">
+                            <span class="item-name">4500 Robux</span>
+                            <span class="item-price">Rp 799.000</span>
+                        </div>
+                         <div class="selection-item" data-nominal="10000 Robux">
+                            <span class="item-name">10000 Robux</span>
+                            <span class="item-price">Rp 1.599.000</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <h2><span class="step-number">3</span>Pilih Pembayaran</h2>
+                </div>
+                <div class="card-body">
+                    <div class="selection-grid" id="payment-grid">
+                        <div class="selection-item" data-payment="DANA">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Logo_dana_blue.svg/2560px-Logo_dana_blue.svg.png" alt="DANA" class="payment-logo">
+                        </div>
+                        <div class="selection-item" data-payment="GoPay">
+                             <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Gopay_logo.svg/2560px-Gopay_logo.svg.png" alt="GoPay" class="payment-logo">
+                        </div>
+                         <div class="selection-item" data-payment="OVO">
+                             <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Logo_ovo_purple.svg/1280px-Logo_ovo_purple.svg.png" alt="OVO" class="payment-logo">
+                        </div>
+                        <div class="selection-item" data-payment="QRIS">
+                             <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Logo_QRIS.svg/1024px-Logo_QRIS.svg.png" alt="QRIS" class="payment-logo">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                 <div class="card-header">
+                    <h2><span class="step-number">4</span>Beli Sekarang</h2>
+                </div>
+                <div class="card-body">
+                    <div class="form-group">
+                        <label for="email">Email (Untuk bukti pembayaran)</label>
+                        <input type="email" id="email" placeholder="Masukkan email aktif">
+                    </div>
+                    <button class="btn-submit" id="btn-buy">Beli Sekarang</button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
